@@ -66,7 +66,7 @@ NESTED_CV = pd.DataFrame({
 # =====================================================================
 @st.cache_data(show_spinner=False)
 def load_data():
-         df = pd.read_csv(os.path.join(BASE, "ru_curated_v4.csv"))
+    df = pd.read_csv(os.path.join(BASE, "ru_curated_v4.csv"))
     df = df[df["Exact_duplicate_of"].isna()].drop_duplicates()
     invalid = ((df[TARGET] < 0) | (df[TARGET] > 100) |
                (df["CH4_selectivity"] < 0) | (df["CH4_selectivity"] > 100) |

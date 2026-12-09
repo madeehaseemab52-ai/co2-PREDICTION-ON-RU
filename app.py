@@ -150,8 +150,7 @@ model = bundle["final"]
 # Header
 # =====================================================================
 st.title("\u2697\ufe0f Ru-Catalysed CO\u2082 Methanation: ML Conversion Predictor")
-st.caption("Machine Learning in Chemical Engineering | CLO-3 End-to-End Project | "
-           "Group: [Name 1, Reg. No.] and [Name 2, Reg. No.]")
+st.caption("By MADEEHA & AYESHA ")
 
 # =====================================================================
 # 1. Introduction & Features
